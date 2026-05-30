@@ -1,0 +1,6 @@
+{
+  "name": "Đoàn TT GDNN-GDTX Hoài Nhơn",
+  "description": "Cổng thông tin điện tử thế hệ mới của Đoàn Trung tâm GDNN-GDTX Hoài Nhơn, tích hợp Dashboard quản trị, Chatbot AI tư vấn và các chức năng trực tuyến hiện đại.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
